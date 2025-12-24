@@ -1,0 +1,6 @@
+# editor
+*.swp
+*.swo
+
+# psql history
+.psql_history
