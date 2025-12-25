@@ -9,7 +9,7 @@ PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 echo "Enter your username:"
 read USERNAME
 
-if (( ${#USERNAME} > 22 )); then 
+if [ ${#USERNAME} -gt 22 ]; then 
   USERNAME="${USERNAME:0:22}"; 
 fi
 
