@@ -9,9 +9,9 @@ PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 echo "Enter your username:"
 read USERNAME
 
-if [ ${#USERNAME} -gt 22 ]; then 
-  USERNAME="${USERNAME:0:22}"; 
-fi
+#if [ ${#USERNAME} -gt 22 ]; then 
+#  USERNAME="${USERNAME:0:22}"; 
+#fi
 
 # Normalizar: trim espacios (bash ya lo lee simple; opcional)
 # Validar longitud (hasta 22 caracteres) – la DB lo controla con VARCHAR(22).
