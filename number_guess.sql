@@ -134,6 +134,7 @@ ALTER TABLE ONLY public.users ALTER COLUMN user_id SET DEFAULT nextval('public.u
 
 INSERT INTO public.games VALUES (1, 1, 16, '2025-12-24 19:05:24.059976');
 INSERT INTO public.games VALUES (2, 1, 6, '2025-12-24 19:05:59.995872');
+INSERT INTO public.games VALUES (3, 1, 8, '2025-12-24 19:22:59.046846');
 
 
 --
@@ -147,7 +148,7 @@ INSERT INTO public.users VALUES (1, 'richard');
 -- Name: games_game_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.games_game_id_seq', 2, true);
+SELECT pg_catalog.setval('public.games_game_id_seq', 3, true);
 
 
 --
